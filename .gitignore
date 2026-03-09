@@ -1,0 +1,11 @@
+# Generated simulation data
+/data/*.mat
+/results/*.mat
+
+# MATLAB state
+*.asv
+*.m~
+
+# OS files
+.DS_Store
+Thumbs.db
